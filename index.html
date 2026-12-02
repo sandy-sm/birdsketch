@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birdsketch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Shantell+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="brand">
+    <h1>Birdsketch</h1>
+    <p>Describe a bird in your own words. I'll draw it and guess the species.</p>
+  </header>
+
+  <section class="chat" aria-label="Chat">
+    <div id="log" class="log" aria-live="polite"></div>
+    <div class="chips" id="chips" aria-label="Examples"></div>
+    <form id="f" autocomplete="off">
+      <input id="q" aria-label="Describe the bird" placeholder="e.g. the beak is red, wings are blue…">
+      <button class="send" type="submit">Draw</button>
+    </form>
+    <div class="tools"><button id="undo" type="button">Undo</button><button id="reset" type="button">New bird</button></div>
+  </section>
+
+  <main class="stage">
+    <div class="fig">
+      <svg viewBox="0 0 500 340" role="img" aria-label="Sketch of the described bird">
+        <defs>
+          <pattern id="unk" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+            <rect width="9" height="9" style="fill:var(--unk)"/>
+            <line x1="0" y1="0" x2="0" y2="9" style="stroke:var(--unk2);stroke-width:2.2"/>
+          </pattern>
+        </defs>
+        <g style="fill:var(--cloud);opacity:.85">
+          <ellipse cx="90" cy="72" rx="48" ry="13"/><ellipse cx="112" cy="62" rx="28" ry="14"/>
+          <ellipse cx="410" cy="112" rx="42" ry="11"/><ellipse cx="392" cy="104" rx="22" ry="11"/>
+          <ellipse cx="300" cy="40" rx="30" ry="8"/>
+        </g>
+        <path d="M-200,302 C60,286 300,296 700,280" style="fill:none;stroke:var(--branch);stroke-width:14;stroke-linecap:round"/>
+        <path d="M60,293 C70,315 90,322 100,322" style="fill:none;stroke:var(--branch);stroke-width:6;stroke-linecap:round"/>
+        <g style="fill:var(--leaf)">
+          <ellipse cx="104" cy="322" rx="16" ry="7" transform="rotate(20 104 322)"/>
+          <ellipse cx="420" cy="276" rx="18" ry="7" transform="rotate(-30 420 276)"/>
+          <ellipse cx="448" cy="296" rx="16" ry="6" transform="rotate(25 448 296)"/>
+          <ellipse cx="20" cy="282" rx="16" ry="6" transform="rotate(-25 20 282)"/>
+        </g>
+        <g id="pos"><g class="bob">
+          <path id="legL" class="leg"/><path id="legR" class="leg"/>
+          <path id="b-tail" class="o"/>
+          <path id="b-back" class="o" d="M-58,2 C-52,-36 18,-50 52,-30 C74,-16 66,30 32,44 C2,54 -44,38 -58,2Z"/>
+          <path id="b-belly" class="o" d="M-44,24 C-24,46 10,52 24,46 C6,34 -18,30 -44,24Z"/>
+          <path id="b-breast" class="o" d="M22,-24 C58,-14 62,30 32,44 C16,50 4,48 -4,44 C12,24 10,-4 22,-24Z"/>
+          <path id="b-wings" class="o" d="M-34,-18 C-4,-34 36,-28 42,-10 C30,10 -12,22 -76,24 C-58,12 -48,-6 -34,-18Z"/>
+          <path id="b-tips" class="o" d="M-76,24 C-60,14 -52,2 -44,-8 C-38,4 -26,14 -10,18 C-34,22 -56,24 -76,24Z"/>
+          <path d="M-14,-12 C-24,4 -40,14 -60,21 M8,-14 C0,2 -14,12 -34,19 M28,-14 C22,0 10,10 -8,16" style="fill:none;stroke:rgba(0,0,0,.28);stroke-width:2;stroke-linecap:round"/>
+          <path id="b-crest" class="o" d="M44,-60 C38,-80 30,-92 24,-100 C40,-92 48,-82 52,-72 C52,-88 56,-98 64,-106 C68,-90 68,-78 66,-62Z"/>
+          <circle id="b-head" class="o" cx="58" cy="-40" r="28"/>
+          <path id="b-throat" class="o" d="M46,-16 C60,-12 76,-18 84,-30 C82,-10 64,-2 44,-6Z"/>
+          <path id="b-beak" class="o"/>
+          <circle id="b-eye" cx="68" cy="-46" r="5.5" style="stroke:#fff;stroke-width:1.5"/>
+          <circle cx="70" cy="-48" r="1.7" fill="#fff"/>
+        </g></g>
+      </svg>
+      <div class="tag" id="cap"></div>
+      <div class="tag" id="sizeL"></div>
+    </div>
+  </main>
+
+  <aside class="match" id="match">
+    <div id="mres" aria-live="polite"></div>
+    <details class="tune">
+      <summary>Tune the matcher</summary>
+      <label for="w">Score blend</label>
+      <input type="range" id="w" min="0" max="100" step="5">
+      <output id="wv" for="w"></output>
+      <p><b>Regex</b> pulls colours, size and shapes from your words. They draw the bird and are scored against each species, part by part.</p>
+      <p><b>RAG</b> runs a BM25 search of everything you've said against each species' written description, so field marks like “forked tail” or “casque” count too.</p>
+      <p><b>Claude</b> (button above) reads the top 6 retrieved species and picks the best fit.</p>
+    </details>
+  </aside>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
