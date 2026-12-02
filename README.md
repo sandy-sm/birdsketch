@@ -24,7 +24,12 @@ Check current free-tier limits before launch.
 ornithological knowledge in original wording, not copied from Wikipedia, Salim Ali or Cornell text. They have not yet been checked against a field guide
 or the Indian BIRDS checklist, so treat them as a first draft and correct anything that looks wrong.
 
-## Species photos (Wikimedia Commons)
+## Photo link
+The top match has a "See photos on Google" link that opens a Google image search for the species (common name, scientific name, "bird") in a new tab.
+The app shows no third-party photos itself and sends nothing about what the user typed.
+
+## Species photos (Wikimedia Commons), optional and currently unused
+
 The top match shows a reference photo with its credit line. Photos are not searched live: a script picks one per species ahead of time and
 stores the link, author and licence inside each bird's `image` field in `birds.json`. The app only links to the file on Wikimedia's servers.
 

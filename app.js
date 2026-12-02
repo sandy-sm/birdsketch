@@ -181,6 +181,7 @@ function heard(){
   return out.join('');
 }
 const safeUrl=u=>/^https:\/\//.test(u||'')?esc(u):'';
+const googleImages=s=>'https://www.google.com/search?tbm=isch&q='+encodeURIComponent(`${s.n} ${s.sci} bird`);
 function photoHtml(s){
   const im=s.img;if(!im||!safeUrl(im.url))return'';
   const lic=safeUrl(im.licenseUrl)?`<a href="${safeUrl(im.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(im.license)}</a>`:esc(im.license);
@@ -194,6 +195,7 @@ function renderMatch(){
   const brk=x=>[x.hasReg?`regex ${pc(x.reg)}`:'',x.hasRag?`RAG ${pc(x.rag)}`:''].filter(Boolean).join(' · ');
   const key=JSON.stringify(T),cl=CL&&CL.key===key?CL:null;
   M.innerHTML=`<h2>Best guess</h2><div class="top">${photoHtml(a.s)}<div class="pct">${pc(a.p)}<small>%</small></div><h3>${a.s.n}</h3><p class="sci">${a.s.sci}</p><span class="meter"><i style="width:${pc(a.p)}%"></i></span><p class="brk">${brk(a)}</p>${a.hits.length?`<p class="hits">Matched in its description: ${a.hits.slice(0,6).map(esc).join(', ')}</p>`:''}<p>${a.s.note}</p><button class="btn" data-sp="${i(a)}">Paint it as this bird</button>
+  <a class="btn ghost link" href="${googleImages(a.s)}" target="_blank" rel="noopener noreferrer">See photos on Google</a>
   ${SAMPLE?`<button class="btn ghost" data-claude ${busy?'disabled':''}>${busy?'Claude is checking…':'Double-check with Claude'}</button>`:''}
   ${cl?`<p class="cl"><b>Claude:</b> ${cl.name?esc(cl.name):'none of these'+(cl.sug?`, maybe a ${esc(cl.sug)}`:'')} · ${cl.conf}%</p>`:''}</div>
   <h2>Also possible · tap to paint</h2><ul class="alt">${r.slice(1,5).map(x=>`<li><button data-sp="${i(x)}"><span>${x.s.n}</span><b>${pc(x.p)}%</b><span class="meter"><i style="width:${pc(x.p)}%"></i></span><small>${brk(x)}</small></button></li>`).join('')}</ul>
