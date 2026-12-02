@@ -6,7 +6,8 @@
   "colors": "beak:red head:brown throat:white breast:white belly:brown back:blue wings:blue/black tail:blue legs:red",
   "features": "beak:long",
   "note": "Perches by ponds and on wires across South Asia. The coral-red dagger beak and electric-blue back give it away.",
-  "marks": "kingfisher chocolate brown head and belly, white bib, turquoise blue back, long red dagger bill, perches on wires near water, dives for fish"
+  "marks": "kingfisher chocolate brown head and belly, white bib, turquoise blue back, long red dagger bill, perches on wires near water, dives for fish",
+  "region": "IN"
  },
  {
   "name": "Common kingfisher",
@@ -15,7 +16,8 @@
   "colors": "beak:black head:blue/green throat:white breast:orange belly:orange back:blue wings:blue/green tail:blue legs:orange/red",
   "features": "beak:long",
   "note": "A sparrow-sized jewel of rivers: shimmering blue above, warm orange below, with a long black bill.",
-  "marks": "kingfisher orange cheek patch, white neck patch, bright blue stripe down the back, short tail, long dagger bill, dives into streams"
+  "marks": "kingfisher orange cheek patch, white neck patch, bright blue stripe down the back, short tail, long dagger bill, dives into streams",
+  "region": "IN"
  },
  {
   "name": "Northern cardinal",
@@ -24,7 +26,8 @@
   "colors": "beak:orange/red head:red/black throat:black breast:red belly:red back:red wings:red tail:red legs:brown crest:red",
   "features": "crest:1",
   "note": "Red all over with a pointed crest and a black mask around a thick orange-red beak.",
-  "marks": "black mask around bill, thick conical bill, pointed crest, songbird, red all over"
+  "marks": "black mask around bill, thick conical bill, pointed crest, songbird, red all over",
+  "region": "other"
  },
  {
   "name": "Blue jay",
@@ -33,7 +36,8 @@
   "colors": "beak:black head:blue/white throat:white breast:white/grey belly:white back:blue wings:blue/black/white tail:blue legs:black crest:blue",
   "features": "crest:1",
   "note": "Bold, noisy and crested: blue above, white face and a black necklace.",
-  "marks": "crest, black necklace collar, white wing bars, barred tail, noisy, jay"
+  "marks": "crest, black necklace collar, white wing bars, barred tail, noisy, jay",
+  "region": "other"
  },
  {
   "name": "American robin",
@@ -42,7 +46,8 @@
   "colors": "beak:yellow head:black/grey throat:white/black breast:orange belly:orange/white back:grey/brown wings:grey/brown tail:black/grey legs:brown",
   "features": "",
   "note": "Grey-brown above with a warm orange breast and a yellow bill. A familiar lawn-hopper.",
-  "marks": "orange red breast, white eye ring, thrush, hops on lawns, pulls worms"
+  "marks": "orange red breast, white eye ring, thrush, hops on lawns, pulls worms",
+  "region": "other"
  },
  {
   "name": "Eastern bluebird",
@@ -51,7 +56,8 @@
   "colors": "beak:black head:blue throat:orange breast:orange belly:white back:blue wings:blue tail:blue legs:black",
   "features": "",
   "note": "A small thrush, sky-blue above with a rusty-orange throat and breast.",
-  "marks": "rusty throat, thrush, perches on fences, open fields"
+  "marks": "rusty throat, thrush, perches on fences, open fields",
+  "region": "other"
  },
  {
   "name": "American goldfinch",
@@ -60,7 +66,8 @@
   "colors": "beak:orange/pink head:yellow/black throat:yellow breast:yellow belly:yellow/white back:yellow wings:black/white tail:black legs:pink/brown",
   "features": "",
   "note": "Tiny and lemon-yellow, with black wings and cap and a short orange beak.",
-  "marks": "black cap, conical bill, white wing bars, finch, bouncy flight"
+  "marks": "black cap, conical bill, white wing bars, finch, bouncy flight",
+  "region": "other"
  },
  {
   "name": "Ruby-throated hummingbird",
@@ -69,7 +76,8 @@
   "colors": "beak:black head:green throat:red breast:white/grey belly:white/grey back:green wings:grey/black tail:black/green legs:black",
   "features": "beak:thin",
   "note": "Barely 8 cm long: emerald back, glowing ruby throat and a needle-thin bill.",
-  "marks": "hummingbird iridescent, hovers, needle thin long bill, nectar, flowers, whirring wings, forked tail"
+  "marks": "hummingbird iridescent, hovers, needle thin long bill, nectar, flowers, whirring wings, forked tail",
+  "region": "other"
  },
  {
   "name": "Purple sunbird",
@@ -78,7 +86,8 @@
   "colors": "beak:black head:purple/blue/black throat:purple breast:purple/black belly:purple/black back:purple/blue wings:black/brown tail:black legs:black",
   "features": "beak:thin",
   "note": "A tiny nectar-feeder. The male shines glossy purple-black, with a slim curved bill.",
-  "marks": "iridescent glossy metallic, curved thin bill, nectar, flowers, hovers"
+  "marks": "iridescent glossy metallic, curved thin bill, nectar, flowers, hovers",
+  "region": "IN"
  },
  {
   "name": "Rose-ringed parakeet",
@@ -87,7 +96,8 @@
   "colors": "beak:red head:green throat:black breast:green belly:green/yellow back:green wings:green tail:green/blue legs:grey",
   "features": "beak:hooked tail:long",
   "note": "Lime-green parrot with a cherry-red hooked beak, a dark neck ring and a long tapering tail.",
-  "marks": "parrot, neck ring collar, long pointed tail, screeching flocks, hooked bill"
+  "marks": "parrot, neck ring collar, long pointed tail, screeching flocks, hooked bill",
+  "region": "IN"
  },
  {
   "name": "Scarlet macaw",
@@ -96,7 +106,8 @@
   "colors": "beak:white/black head:red throat:red breast:red belly:red back:red wings:red/yellow/blue tail:red/blue legs:grey",
   "features": "beak:hooked tail:long",
   "note": "A huge rainforest parrot: scarlet body, yellow-and-blue wings and a long red tail.",
-  "marks": "parrot, bare white face, long pointed tail, rainforest, hooked bill, rainbow colourful"
+  "marks": "parrot, bare white face, long pointed tail, rainforest, hooked bill, rainbow colourful",
+  "region": "other"
  },
  {
   "name": "American flamingo",
@@ -105,7 +116,8 @@
   "colors": "beak:pink/black head:pink throat:pink breast:pink belly:pink back:pink wings:pink/black tail:pink legs:pink",
   "features": "legs:long beak:hooked",
   "note": "Tall and pink, on stilt-like legs, with a bent, black-tipped bill.",
-  "marks": "very long legs, long neck, stands on one leg, wading, lakes, bent bill"
+  "marks": "very long legs, long neck, stands on one leg, wading, lakes, bent bill",
+  "region": "other"
  },
  {
   "name": "Bald eagle",
@@ -114,7 +126,8 @@
   "colors": "beak:yellow head:white throat:white breast:brown belly:brown back:brown wings:brown tail:white legs:yellow",
   "features": "beak:hooked",
   "note": "A large raptor: dark brown body, snow-white head and tail, heavy yellow hooked beak.",
-  "marks": "eagle raptor, bird of prey, talons, soars, white head and tail, catches fish"
+  "marks": "eagle raptor, bird of prey, talons, soars, white head and tail, catches fish",
+  "region": "other"
  },
  {
   "name": "Atlantic puffin",
@@ -123,7 +136,8 @@
   "colors": "beak:orange/black/yellow head:black/white throat:black/grey breast:white belly:white back:black wings:black tail:black legs:orange",
   "features": "beak:huge",
   "note": "A black-and-white seabird with a pale face and a big triangular, orange-striped bill.",
-  "marks": "seabird, triangular colourful bill, white cheeks, sea cliffs, orange feet"
+  "marks": "seabird, triangular colourful bill, white cheeks, sea cliffs, orange feet",
+  "region": "other"
  },
  {
   "name": "Toco toucan",
@@ -132,7 +146,8 @@
   "colors": "beak:orange/yellow/black head:black throat:white breast:black belly:black back:black wings:black tail:black legs:blue/grey",
   "features": "beak:huge",
   "note": "Black body, white throat and an enormous orange bill about a third of its length.",
-  "marks": "toucan enormous banana bill, white throat, blue eye skin, rainforest"
+  "marks": "toucan enormous banana bill, white throat, blue eye skin, rainforest",
+  "region": "other"
  },
  {
   "name": "Indian peafowl",
@@ -141,7 +156,8 @@
   "colors": "beak:grey/white head:blue throat:blue breast:blue belly:blue/black back:green/blue wings:brown/grey tail:green/blue legs:grey crest:blue",
   "features": "crest:1 tail:long",
   "note": "Iridescent blue neck, a fan-shaped crest and a long green train of eyed feathers.",
-  "marks": "peacock, fan crest, long train, eye spots, iridescent, dances, national bird of India"
+  "marks": "peacock, fan crest, long train, eye spots, iridescent, dances, national bird of India",
+  "region": "IN"
  },
  {
   "name": "House crow",
@@ -150,7 +166,8 @@
   "colors": "beak:black head:black/grey throat:black breast:black/grey belly:black back:black wings:black tail:black legs:black",
   "features": "",
   "note": "Glossy black with a stout black bill and a smoky-grey neck. At home in every Indian city.",
-  "marks": "crow grey neck collar, glossy, cawing, city"
+  "marks": "crow grey neck collar, glossy, cawing, city",
+  "region": "IN"
  },
  {
   "name": "House sparrow",
@@ -159,7 +176,8 @@
   "colors": "beak:black/yellow head:grey/brown throat:black breast:grey belly:grey/white back:brown wings:brown/white tail:brown legs:pink/brown",
   "features": "",
   "note": "Streaky brown back, grey crown and, on the male, a black bib. Small and chirpy.",
-  "marks": "sparrow black bib, streaked back, conical bill, city, chirping"
+  "marks": "sparrow black bib, streaked back, conical bill, city, chirping",
+  "region": "IN"
  },
  {
   "name": "Mallard",
@@ -168,7 +186,8 @@
   "colors": "beak:yellow head:green throat:green/white breast:brown belly:grey/white back:grey/brown wings:grey/blue tail:white/black legs:orange",
   "features": "",
   "note": "The drake has a glossy green head, white collar, chestnut breast and yellow bill.",
-  "marks": "duck, white neck ring collar, curled tail, swims, ponds, blue wing patch, webbed feet"
+  "marks": "duck, white neck ring collar, curled tail, swims, ponds, blue wing patch, webbed feet",
+  "region": "IN"
  },
  {
   "name": "Indian roller",
@@ -177,7 +196,8 @@
   "colors": "beak:black head:blue/green throat:purple/pink breast:brown belly:blue back:brown/green wings:blue/purple tail:blue legs:yellow",
   "features": "",
   "note": "Plain on a wire, dazzling in flight: brown breast, then wings flashing two shades of blue.",
-  "marks": "flashes bright blue wings in flight, perches on wires, pinkish streaked throat"
+  "marks": "flashes bright blue wings in flight, perches on wires, pinkish streaked throat",
+  "region": "IN"
  },
  {
   "name": "Eurasian magpie",
@@ -186,7 +206,8 @@
   "colors": "beak:black head:black throat:black breast:black belly:white back:black wings:black/white/blue tail:black/green legs:black",
   "features": "tail:long",
   "note": "Crisp black and white with a green-blue sheen and a very long tail.",
-  "marks": "magpie pied black and white, long wedge tail, iridescent"
+  "marks": "magpie pied black and white, long wedge tail, iridescent",
+  "region": "other"
  },
  {
   "name": "Barn owl",
@@ -195,7 +216,8 @@
   "colors": "beak:white/pink head:white/yellow throat:white breast:white belly:white back:yellow/grey/brown wings:yellow/brown tail:yellow legs:white/grey",
   "features": "beak:hooked",
   "note": "Heart-shaped white face, pale front and a golden-buff back. A silent night hunter.",
-  "marks": "owl heart shaped face, nocturnal, night, black eyes, screech"
+  "marks": "owl heart shaped face, nocturnal, night, black eyes, screech",
+  "region": "IN"
  },
  {
   "name": "Common myna",
@@ -204,7 +226,8 @@
   "colors": "beak:yellow head:black throat:black breast:brown belly:brown/white back:brown wings:brown/white tail:black legs:yellow",
   "features": "",
   "note": "Chocolate-brown with a black head, yellow bill and bare yellow skin around the eye.",
-  "marks": "myna yellow eye patch skin, white wing patch, walks, city"
+  "marks": "myna yellow eye patch skin, white wing patch, walks, city",
+  "region": "IN"
  },
  {
   "name": "European goldfinch",
@@ -213,7 +236,8 @@
   "colors": "beak:white/pink head:red/white/black throat:white breast:brown/white belly:white back:brown wings:black/yellow tail:black legs:pink",
   "features": "",
   "note": "A tiny finch with a red face, black-and-white head and gold bars on black wings.",
-  "marks": "red face mask, gold yellow wing bars, finch, thistles"
+  "marks": "red face mask, gold yellow wing bars, finch, thistles",
+  "region": "other"
  },
  {
   "name": "Indian golden oriole",
@@ -222,7 +246,8 @@
   "colors": "beak:pink/red head:yellow/black throat:yellow breast:yellow belly:yellow back:yellow wings:black tail:black/yellow legs:grey",
   "features": "",
   "note": "Brilliant golden-yellow with black wings, a black eye-stripe and a pink bill.",
-  "marks": "oriole black eye stripe, red eye, pink bill, mango trees, fluty song"
+  "marks": "oriole black eye stripe, red eye, pink bill, mango trees, fluty song",
+  "region": "IN"
  },
  {
   "name": "Scarlet tanager",
@@ -231,7 +256,8 @@
   "colors": "beak:grey/yellow head:red throat:red breast:red belly:red back:red wings:black tail:black legs:grey",
   "features": "",
   "note": "A blazing red body against jet-black wings and tail.",
-  "marks": "tanager red body black wings, songbird, forest"
+  "marks": "tanager red body black wings, songbird, forest",
+  "region": "other"
  },
  {
   "name": "Rock pigeon",
@@ -240,7 +266,8 @@
   "colors": "beak:black/grey head:grey/blue throat:green/purple breast:grey/purple belly:grey back:grey wings:grey/black tail:grey/black legs:red/pink",
   "features": "",
   "note": "Blue-grey city pigeon with two dark wing bars and a shimmering green-purple neck.",
-  "marks": "pigeon dove iridescent neck, two black wing bars, city, cooing, orange eye"
+  "marks": "pigeon dove iridescent neck, two black wing bars, city, cooing, orange eye",
+  "region": "IN"
  },
  {
   "name": "Barn swallow",
@@ -249,7 +276,8 @@
   "colors": "beak:black head:blue throat:red/orange breast:white/orange belly:white/orange back:blue wings:blue/black tail:blue/black legs:black",
   "features": "tail:long",
   "note": "Glossy steel-blue above, rusty throat and a deeply forked tail with long streamers.",
-  "marks": "swallow deeply forked tail, tail streamers, swooping flight, glossy, rusty forehead"
+  "marks": "swallow deeply forked tail, tail streamers, swooping flight, glossy, rusty forehead",
+  "region": "IN"
  },
  {
   "name": "Black drongo",
@@ -258,7 +286,8 @@
   "colors": "beak:black head:black throat:black breast:black belly:black back:black wings:black tail:black legs:black",
   "features": "tail:long",
   "note": "Glossy black with a long, deeply forked tail. Fearlessly chases crows and hawks.",
-  "marks": "drongo forked fish tail, glossy, perches on wires, red eye, white spot at bill"
+  "marks": "drongo forked fish tail, glossy, perches on wires, red eye, white spot at bill",
+  "region": "IN"
  },
  {
   "name": "Red-vented bulbul",
@@ -267,7 +296,8 @@
   "colors": "beak:black head:black throat:black breast:brown/grey belly:white/grey back:brown wings:brown tail:brown/black legs:black crest:black",
   "features": "crest:1",
   "note": "Smoky-brown with a black crested head and a bright red patch under the tail.",
-  "marks": "bulbul red vent under tail, crest, scaly pattern, garden"
+  "marks": "bulbul red vent under tail, crest, scaly pattern, garden",
+  "region": "IN"
  },
  {
   "name": "Coppersmith barbet",
@@ -276,7 +306,8 @@
   "colors": "beak:black head:red/yellow/black throat:yellow breast:red/green belly:green/white back:green wings:green tail:green legs:orange/red",
   "features": "beak:huge",
   "note": "Tiny, plump and green with a crimson forehead and yellow throat; calls tuk-tuk all day.",
-  "marks": "barbet red forehead, crimson patch, yellow eye ring, streaked belly, thick bill, tuk tuk call, plump"
+  "marks": "barbet red forehead, crimson patch, yellow eye ring, streaked belly, thick bill, tuk tuk call, plump",
+  "region": "IN"
  },
  {
   "name": "Eurasian hoopoe",
@@ -285,7 +316,8 @@
   "colors": "beak:black head:orange/brown throat:orange breast:orange/brown belly:white back:orange/brown wings:black/white tail:black/white legs:grey crest:orange/black",
   "features": "crest:1 beak:thin",
   "note": "Orange-buff with a fan-like black-tipped crest, zebra-striped wings and a long curved bill.",
-  "marks": "hoopoe fan crest black tipped, zebra striped barred wings, long curved thin bill, probes ground"
+  "marks": "hoopoe fan crest black tipped, zebra striped barred wings, long curved thin bill, probes ground",
+  "region": "IN"
  },
  {
   "name": "Green bee-eater",
@@ -294,7 +326,8 @@
   "colors": "beak:black head:green/orange throat:green/blue breast:green belly:green back:green wings:green tail:green legs:grey",
   "features": "beak:thin tail:long",
   "note": "Slim, grass-green bird with a black eye-stripe, a curved bill and needle-like central tail feathers.",
-  "marks": "bee-eater black eye stripe mask, curved thin bill, tail streamers pin feathers, catches insects in flight, coppery crown"
+  "marks": "bee-eater black eye stripe mask, curved thin bill, tail streamers pin feathers, catches insects in flight, coppery crown",
+  "region": "IN"
  },
  {
   "name": "Indian paradise flycatcher",
@@ -303,7 +336,8 @@
   "colors": "beak:blue/black head:black/blue throat:black breast:white belly:white back:white/orange wings:white/black/orange tail:white/orange legs:grey crest:black",
   "features": "crest:1 tail:long",
   "note": "Glossy black crested head and extremely long white or rufous tail ribbons.",
-  "marks": "flycatcher very long tail ribbons streamers, crest, blue eye ring, white or rufous"
+  "marks": "flycatcher very long tail ribbons streamers, crest, blue eye ring, white or rufous",
+  "region": "IN"
  },
  {
   "name": "Great hornbill",
@@ -312,7 +346,8 @@
   "colors": "beak:yellow head:black/white/yellow throat:black breast:black belly:black/white back:black wings:black/white/yellow tail:white/black legs:grey",
   "features": "beak:huge",
   "note": "A huge forest bird with an enormous yellow bill topped by a casque, and a black-and-white body.",
-  "marks": "hornbill casque helmet on bill, enormous curved bill, whooshing wing beats, forest canopy"
+  "marks": "hornbill casque helmet on bill, enormous curved bill, whooshing wing beats, forest canopy",
+  "region": "IN"
  },
  {
   "name": "Painted stork",
@@ -321,7 +356,8 @@
   "colors": "beak:yellow/orange head:orange/yellow throat:white breast:white/black belly:white back:white wings:white/black/pink tail:pink/black legs:pink/red",
   "features": "legs:long beak:long",
   "note": "Tall white stork with a waxy yellow down-curved bill, bare orange face and pink-washed wings.",
-  "marks": "stork wader, long legs, down curved heavy bill, pink wing feathers, black breast band, wetlands"
+  "marks": "stork wader, long legs, down curved heavy bill, pink wing feathers, black breast band, wetlands",
+  "region": "IN"
  },
  {
   "name": "Cattle egret",
@@ -330,7 +366,8 @@
   "colors": "beak:yellow head:white/orange throat:white breast:white belly:white back:white wings:white tail:white legs:black/yellow",
   "features": "legs:long beak:long",
   "note": "A small white heron with a stout yellow bill that follows cattle; orange plumes when breeding.",
-  "marks": "heron egret wader, follows cattle, buff orange plumes when breeding, all white"
+  "marks": "heron egret wader, follows cattle, buff orange plumes when breeding, all white",
+  "region": "IN"
  },
  {
   "name": "Oriental magpie-robin",
@@ -339,7 +376,8 @@
   "colors": "beak:black head:black throat:black breast:black belly:white back:black wings:black/white tail:black/white legs:grey",
   "features": "",
   "note": "Pied black and white with a white wing stripe; cocks its tail up while singing.",
-  "marks": "pied, white wing patch, cocked tail, songster, garden"
+  "marks": "pied, white wing patch, cocked tail, songster, garden",
+  "region": "IN"
  },
  {
   "name": "European robin",
@@ -348,7 +386,8 @@
   "colors": "beak:black head:orange/brown throat:orange breast:orange belly:white back:brown wings:brown tail:brown legs:brown",
   "features": "",
   "note": "Small and round with an orange-red face and breast and an olive-brown back.",
-  "marks": "round plump, orange face and breast, garden"
+  "marks": "round plump, orange face and breast, garden",
+  "region": "other"
  },
  {
   "name": "Indian pitta",
@@ -357,7 +396,8 @@
   "colors": "beak:black head:black/brown/white throat:white breast:brown/yellow belly:yellow/red back:green wings:green/blue/black tail:blue legs:pink",
   "features": "",
   "note": "A stubby, rainbow-coloured ground bird: black eye-stripe, green back, blue shoulder and red vent.",
-  "marks": "pitta colourful rainbow, black eye stripe mask, red vent, stubby short tail, ground dweller"
+  "marks": "pitta colourful rainbow, black eye stripe mask, red vent, stubby short tail, ground dweller",
+  "region": "IN"
  },
  {
   "name": "Sarus crane",
@@ -366,6 +406,597 @@
   "colors": "beak:grey/green head:red/grey throat:grey breast:grey belly:grey back:grey wings:grey/black tail:grey legs:pink/red",
   "features": "legs:long beak:long",
   "note": "The tallest flying bird: grey plumage, a bare red head and neck, and long pink legs.",
-  "marks": "crane tallest, red head and neck, long legs, pairs dance, wetlands"
+  "marks": "crane tallest, red head and neck, long legs, pairs dance, wetlands",
+  "region": "IN"
+ },
+ {
+  "name": "Asian koel",
+  "sci": "Eudynamys scolopaceus",
+  "size": 3,
+  "colors": "beak:green/grey head:black throat:black breast:black belly:black back:black wings:black tail:black legs:grey",
+  "features": "tail:long",
+  "note": "The male is glossy black with a crimson eye and a pale greenish bill. Its rising ku-oo call is the sound of an Indian summer.",
+  "marks": "koel cuckoo, red eye, pale green bill, long tail, loud rising ku-oo call, hides in mango and neem trees",
+  "region": "IN"
+ },
+ {
+  "name": "Greater coucal",
+  "sci": "Centropus sinensis",
+  "size": 3,
+  "colors": "beak:black head:black throat:black breast:black belly:black back:chestnut wings:chestnut tail:black legs:black",
+  "features": "tail:long",
+  "note": "A big, black, long-tailed ground-skulker with rich chestnut wings and a red eye. It climbs through bushes more than it flies.",
+  "marks": "crow pheasant, chestnut wings, red eye, long broad tail, deep hoot, scrub and gardens, clumsy flight",
+  "region": "IN"
+ },
+ {
+  "name": "Jungle babbler",
+  "sci": "Argya striata",
+  "size": 2,
+  "colors": "beak:yellow head:brown/grey throat:brown breast:brown belly:brown back:brown wings:brown tail:brown legs:yellow",
+  "features": "tail:long",
+  "note": "A dusty-brown, pale-eyed bird that moves in noisy gangs of six or seven, hence its nickname seven sisters.",
+  "marks": "seven sisters, noisy flocks, pale yellowish eyes, plain dusty brown, long tail, hops on the ground, gardens",
+  "region": "IN"
+ },
+ {
+  "name": "Oriental white-eye",
+  "sci": "Zosterops palpebrosus",
+  "size": 1,
+  "colors": "beak:black head:green throat:yellow breast:grey belly:white back:green wings:green tail:green legs:grey",
+  "features": "",
+  "note": "A tiny olive-green bird with a clear white ring around the eye and a yellow throat. Travels in chattering flocks.",
+  "marks": "white eye ring, tiny, flocks in trees, yellow throat, olive green, active, thin song",
+  "region": "IN"
+ },
+ {
+  "name": "Common tailorbird",
+  "sci": "Orthotomus sutorius",
+  "size": 1,
+  "colors": "beak:brown head:chestnut throat:white breast:white belly:white back:green wings:green tail:green legs:pink",
+  "features": "tail:long",
+  "note": "A tiny green bird with a rusty cap that holds its tail cocked. It stitches leaves together to make its nest.",
+  "marks": "cocked tail, stitches leaves for nest, rusty crown, loud chee-chee-chee, tiny, garden, restless",
+  "region": "IN"
+ },
+ {
+  "name": "Indian robin",
+  "sci": "Copsychus fulicatus",
+  "size": 2,
+  "colors": "beak:black head:black throat:black breast:black belly:black back:black wings:black/white tail:black legs:black",
+  "features": "tail:long",
+  "note": "A ground-hopper. The male is black with a white shoulder patch and a rusty patch under the tail, which it flicks upright.",
+  "marks": "cocked tail, chestnut patch under tail, white shoulder patch, hops on the ground, scrub, rocky fields",
+  "region": "IN"
+ },
+ {
+  "name": "Asian pied starling",
+  "sci": "Gracupica contra",
+  "size": 2,
+  "colors": "beak:orange/red head:black/white throat:black breast:black belly:black/white back:black wings:black/white tail:black legs:yellow",
+  "features": "",
+  "note": "A bold black-and-white starling with a white cheek, an orange bill with a red base, and a patch of yellow skin around the eye.",
+  "marks": "pied myna, white cheek patch, orange bill red base, yellow eye skin, black and white, walks on lawns",
+  "region": "IN"
+ },
+ {
+  "name": "Indian grey hornbill",
+  "sci": "Ocyceros birostris",
+  "size": 3,
+  "colors": "beak:grey/black head:grey throat:grey breast:grey belly:white/grey back:grey wings:grey/white tail:grey/white legs:grey",
+  "features": "beak:huge tail:long",
+  "note": "A dusty-grey hornbill with a curved bill topped by a casque, and a long tail with white tips. Often seen on banyan and fig trees.",
+  "marks": "hornbill, casque on curved bill, long tail white tips, grey, flaps then glides, fig and banyan trees",
+  "region": "IN"
+ },
+ {
+  "name": "White-breasted waterhen",
+  "sci": "Amaurornis phoenicurus",
+  "size": 3,
+  "colors": "beak:yellow/green head:grey/white throat:white breast:white belly:white/chestnut back:grey wings:grey tail:grey legs:yellow",
+  "features": "legs:long",
+  "note": "Slaty grey above with a white face and breast and a rusty patch under the tail. Walks boldly at pond edges, flicking its tail.",
+  "marks": "white face and breast, slaty grey back, rusty under tail, cocks tail, ponds, reeds, long yellow-green legs, krrr call",
+  "region": "IN"
+ },
+ {
+  "name": "Purple swamphen",
+  "sci": "Porphyrio porphyrio",
+  "size": 3,
+  "colors": "beak:red head:blue/purple throat:purple breast:purple belly:blue back:blue wings:blue tail:black legs:red",
+  "features": "beak:huge legs:long",
+  "note": "A chunky purple-blue marsh bird with a thick red bill, a red forehead shield and long red legs.",
+  "marks": "red frontal shield, thick red bill, long red legs, flicks tail, marsh, reedbeds, purple blue",
+  "region": "IN"
+ },
+ {
+  "name": "Pheasant-tailed jacana",
+  "sci": "Hydrophasianus chirurgus",
+  "size": 3,
+  "colors": "beak:grey head:white/yellow throat:white breast:black belly:brown back:brown wings:white/brown tail:black legs:green/grey",
+  "features": "legs:long tail:long",
+  "note": "Walks on floating lily pads using huge toes. In breeding dress it has a white face, golden nape and a long curved tail.",
+  "marks": "long toes walks on lily pads, long curved tail, white wings in flight, golden nape, black neck stripe, ponds",
+  "region": "IN"
+ },
+ {
+  "name": "Red-wattled lapwing",
+  "sci": "Vanellus indicus",
+  "size": 3,
+  "colors": "beak:red/black head:black throat:black breast:black belly:white back:brown wings:brown/white tail:black/white legs:yellow",
+  "features": "legs:long",
+  "note": "Brown above and white below with a black head and breast, a red wattle in front of the eye, and long yellow legs.",
+  "marks": "red wattle, white stripe from eye down neck, did-he-do-it call, open fields, yellow legs, loud alarm, runs and stops",
+  "region": "IN"
+ },
+ {
+  "name": "Black-winged stilt",
+  "sci": "Himantopus himantopus",
+  "size": 3,
+  "colors": "beak:black head:white/black throat:white breast:white belly:white back:black wings:black tail:grey legs:pink/red",
+  "features": "beak:long legs:long",
+  "note": "A black-and-white wader on absurdly long pink legs, with a needle-thin straight bill.",
+  "marks": "extremely long pink legs, thin straight black bill, black wings, white body, shallow water, wetlands, yelping call",
+  "region": "IN"
+ },
+ {
+  "name": "Little cormorant",
+  "sci": "Microcarbo niger",
+  "size": 3,
+  "colors": "beak:grey/black head:black throat:black breast:black belly:black back:black wings:black tail:black legs:black",
+  "features": "beak:hooked",
+  "note": "A small glossy-black water bird with a short hooked bill. It swims low, dives for fish, and dries its wings spread wide on a perch.",
+  "marks": "swims low in water, dives, dries wings spread out, glossy black, short hooked bill, ponds and lakes",
+  "region": "IN"
+ },
+ {
+  "name": "Indian pond heron",
+  "sci": "Ardeola grayii",
+  "size": 3,
+  "colors": "beak:yellow/black head:brown throat:white breast:buff/brown belly:white back:brown wings:white tail:white legs:yellow/green",
+  "features": "beak:long",
+  "note": "Hunched and streaky brown while standing, then a flash of pure white wings when it flies up. A patient hunter at every pond.",
+  "marks": "paddy bird, hunched, brown streaks, flashes white wings in flight, ponds and paddy fields, stands still",
+  "region": "IN"
+ },
+ {
+  "name": "Black kite",
+  "sci": "Milvus migrans",
+  "size": 4,
+  "colors": "beak:black/yellow head:brown throat:brown breast:brown belly:brown back:brown wings:brown/black tail:brown legs:yellow",
+  "features": "beak:hooked tail:long",
+  "note": "A dark-brown raptor with a shallow fork in the tail, forever circling over towns and rubbish dumps.",
+  "marks": "bird of prey, shallow forked tail, soars over cities, circles, scavenger, snatches food, shrill whistle",
+  "region": "IN"
+ },
+ {
+  "name": "Brahminy kite",
+  "sci": "Haliastur indus",
+  "size": 4,
+  "colors": "beak:grey/yellow head:white throat:white breast:white belly:chestnut back:chestnut wings:chestnut/black tail:chestnut legs:yellow",
+  "features": "beak:hooked",
+  "note": "A handsome raptor with a snow-white head and breast and a rich chestnut body. Common along coasts, rivers and lakes.",
+  "marks": "bird of prey, white head and breast, chestnut body, rounded tail, near water, fish, soaring",
+  "region": "IN"
+ },
+ {
+  "name": "Shikra",
+  "sci": "Accipiter badius",
+  "size": 3,
+  "colors": "beak:black/yellow head:grey throat:white breast:orange/white belly:white back:grey wings:grey tail:grey legs:yellow",
+  "features": "beak:hooked",
+  "note": "A small grey hawk with a finely barred rusty breast and red eyes, dashing after small birds in gardens.",
+  "marks": "small hawk, barred rusty breast, red eyes, hunts small birds, bird of prey, gardens, ki-ki-ki call",
+  "region": "IN"
+ },
+ {
+  "name": "Spotted owlet",
+  "sci": "Athene brama",
+  "size": 2,
+  "colors": "beak:yellow/grey head:grey/brown throat:white breast:brown/white belly:white back:brown wings:brown tail:brown legs:grey",
+  "features": "",
+  "note": "A small, round, white-spotted owl with fierce yellow eyes. Often seen in daylight at tree holes and old buildings, bobbing its head.",
+  "marks": "small owl, white spots, white collar, yellow eyes, bobs head, daytime, tree hole, old buildings, chirurr call",
+  "region": "IN"
+ },
+ {
+  "name": "Red-whiskered bulbul",
+  "sci": "Pycnonotus jocosus",
+  "size": 2,
+  "colors": "beak:black head:black/white throat:white breast:white belly:white back:brown wings:brown tail:brown legs:black crest:black",
+  "features": "crest:1",
+  "note": "A perky bulbul with a pointed black crest, a red patch behind the eye, white cheeks and a red patch under the tail.",
+  "marks": "pointed black crest, red whisker behind eye, white cheek, red under tail, garden, cheerful call",
+  "region": "IN"
+ },
+ {
+  "name": "Rufous treepie",
+  "sci": "Dendrocitta vagabunda",
+  "size": 3,
+  "colors": "beak:black head:black throat:black breast:brown belly:orange/buff back:orange/brown wings:grey/white tail:grey/black legs:black",
+  "features": "tail:long",
+  "note": "A long-tailed crow relative with a black hood, a warm rusty back, buff belly and pale grey wings and tail.",
+  "marks": "treepie, very long grey tail black tip, black hood, rusty back, buff belly, noisy kokila call, trees",
+  "region": "IN"
+ },
+ {
+  "name": "Jungle crow",
+  "sci": "Corvus macrorhynchos",
+  "size": 4,
+  "colors": "beak:black head:black throat:black breast:black belly:black back:black wings:black tail:black legs:black",
+  "features": "beak:huge",
+  "note": "A big, heavy-billed crow, glossy all over black, with a deep caw. Larger than the house crow and lacking its grey neck.",
+  "marks": "jungle crow, deep caw, thick heavy bill, all black, larger than house crow, forest and towns",
+  "region": "IN"
+ },
+ {
+  "name": "Grey francolin",
+  "sci": "Ortygornis pondicerianus",
+  "size": 3,
+  "colors": "beak:black head:brown throat:buff breast:brown belly:buff back:brown wings:brown tail:chestnut legs:brown",
+  "features": "",
+  "note": "A plump, barred brown partridge with a buff throat edged in dark. It runs through dry scrub calling a ringing ka-tee-tar.",
+  "marks": "partridge, barred brown, buff throat with dark border, ka-tee-tar call, runs on ground, dry scrub, rusty tail",
+  "region": "IN"
+ },
+ {
+  "name": "Red junglefowl",
+  "sci": "Gallus gallus",
+  "size": 4,
+  "colors": "beak:brown/yellow head:red throat:orange/gold breast:chestnut/orange belly:brown/black back:chestnut wings:chestnut/green tail:green/black legs:grey",
+  "features": "tail:long",
+  "note": "The wild ancestor of the farm chicken. The cock has a red comb, golden neck feathers and a long arched glossy tail.",
+  "marks": "wild chicken, red comb and wattles, golden neck hackles, arched glossy tail, forest floor, crowing",
+  "region": "IN"
+ },
+ {
+  "name": "Pied kingfisher",
+  "sci": "Ceryle rudis",
+  "size": 3,
+  "colors": "beak:black head:black/white throat:white breast:white/black belly:white back:black/white wings:black/white tail:black/white legs:black",
+  "features": "beak:long crest:1",
+  "note": "A black-and-white speckled kingfisher that hovers over water and then plunges for fish. Often rattles loudly.",
+  "marks": "hovers over water then dives, black and white speckled, breast band, shaggy crest, fish, ponds, rattling call",
+  "region": "IN"
+ },
+ {
+  "name": "Stork-billed kingfisher",
+  "sci": "Pelargopsis capensis",
+  "size": 3,
+  "colors": "beak:red head:brown throat:buff/yellow breast:orange belly:orange back:blue/green wings:blue/green tail:blue legs:red",
+  "features": "beak:huge",
+  "note": "A large kingfisher with an enormous red bill, a brown cap, a turquoise-green back and orange underparts.",
+  "marks": "very big red bill, brown cap, turquoise back, large kingfisher, rivers and mangroves, loud cackle",
+  "region": "IN"
+ },
+ {
+  "name": "Eurasian collared dove",
+  "sci": "Streptopelia decaocto",
+  "size": 3,
+  "colors": "beak:black head:grey/buff throat:white breast:pink/grey belly:grey/white back:brown/grey wings:grey/black tail:grey/white legs:red",
+  "features": "",
+  "note": "A pale, fawn-grey dove with a thin black half-collar on the back of the neck and a three-note coo.",
+  "marks": "black half collar on neck, pale grey fawn, three-note coo, gardens, overhead wires",
+  "region": "IN"
+ },
+ {
+  "name": "Laughing dove",
+  "sci": "Spilopelia senegalensis",
+  "size": 2,
+  "colors": "beak:black head:pink/grey throat:pink breast:pink belly:white back:brown wings:brown/blue tail:brown/white legs:pink",
+  "features": "tail:long",
+  "note": "A small pinkish-brown dove with a speckled patch across the chest and a long tail with white edges. Its call is a soft laugh.",
+  "marks": "speckled necklace, pinkish brown, long tail with white edges, laughing coo, small dove, villages and towns",
+  "region": "IN"
+ },
+ {
+  "name": "Alexandrine parakeet",
+  "sci": "Psittacula eupatria",
+  "size": 4,
+  "colors": "beak:red head:green throat:black/green breast:green belly:green back:green wings:green/maroon tail:green/blue legs:grey",
+  "features": "beak:hooked tail:long",
+  "note": "A big green parakeet with a heavy red bill, a maroon patch on each shoulder and a deeper voice than its smaller cousins.",
+  "marks": "maroon patch on shoulder, thick red hooked bill, black chin stripe, pink neck ring, large parakeet, deep voice",
+  "region": "IN"
+ },
+ {
+  "name": "Plum-headed parakeet",
+  "sci": "Psittacula cyanocephala",
+  "size": 2,
+  "colors": "beak:orange/yellow head:red/purple throat:black/green breast:green belly:green/yellow back:green wings:green/red tail:blue/green legs:grey",
+  "features": "beak:hooked tail:long",
+  "note": "A slim green parakeet. The male has a plum-red head, a narrow black collar and a long tail tipped in white.",
+  "marks": "plum coloured head, black collar, red shoulder patch, long tail with pale tip, fast flight, parakeet",
+  "region": "IN"
+ },
+ {
+  "name": "Tickell's blue flycatcher",
+  "sci": "Cyornis tickelliae",
+  "size": 2,
+  "colors": "beak:black head:blue throat:orange breast:orange belly:white back:blue wings:blue tail:blue legs:grey",
+  "features": "",
+  "note": "A small flycatcher, rich blue above with a bright orange throat and breast and a white belly. Sings from the shady undergrowth.",
+  "marks": "flycatcher, deep blue above, orange throat and breast, white belly, forest undergrowth, sweet song",
+  "region": "IN"
+ },
+ {
+  "name": "Long-tailed shrike",
+  "sci": "Lanius schach",
+  "size": 2,
+  "colors": "beak:black head:grey/black throat:white breast:white/orange belly:white/orange back:grey/chestnut wings:black tail:black legs:black",
+  "features": "beak:hooked tail:long",
+  "note": "A neat grey-and-rufous shrike with a black mask through the eye, a hooked bill and a long black tail. Watches from wires and bushes.",
+  "marks": "shrike, black eye mask, rufous rump, long black tail, hooked bill, perches on wires, impales prey",
+  "region": "IN"
+ },
+ {
+  "name": "Scaly-breasted munia",
+  "sci": "Lonchura punctulata",
+  "size": 1,
+  "colors": "beak:grey/black head:brown throat:brown breast:white/brown belly:white back:brown wings:brown tail:brown legs:grey",
+  "features": "beak:short",
+  "note": "A small chestnut-brown finch with a scaly pattern on its pale breast and a stout grey conical bill. Feeds in flocks on grass seeds.",
+  "marks": "spotted munia, scaly breast pattern, conical bill, small flocks, grass seeds, sparrow like",
+  "region": "IN"
+ },
+ {
+  "name": "Baya weaver",
+  "sci": "Ploceus philippinus",
+  "size": 1,
+  "colors": "beak:grey/brown head:yellow/black throat:brown breast:yellow belly:white/buff back:brown wings:brown tail:brown legs:pink",
+  "features": "beak:short",
+  "note": "Famous for hanging, retort-shaped nests. The breeding male has a bright yellow crown and a dark face mask over a streaky brown back.",
+  "marks": "weaver bird, hanging retort nest, yellow cap breeding male, dark face mask, streaked back, colonies, thick bill, palms and rice fields",
+  "region": "IN"
+ },
+ {
+  "name": "Ashy prinia",
+  "sci": "Prinia socialis",
+  "size": 1,
+  "colors": "beak:black head:grey throat:white breast:orange/buff belly:orange/buff back:grey wings:brown/chestnut tail:grey/black legs:pink/brown",
+  "features": "tail:long",
+  "note": "A tiny wren-warbler, slate grey above and rusty below, with a long tail that it flicks and holds cocked.",
+  "marks": "long tail often cocked and wagged, tiny, rusty belly, wiry tit-tit call, grass and scrub, wren warbler",
+  "region": "IN"
+ },
+ {
+  "name": "Brown-headed barbet",
+  "sci": "Psilopogon zeylanicus",
+  "size": 2,
+  "colors": "beak:orange head:brown throat:brown breast:brown/green belly:green back:green wings:green tail:green legs:orange",
+  "features": "beak:huge",
+  "note": "A plump green barbet with a streaky brown head, an orange bill and orange skin around the eye. Calls a loud kutroo from fruiting trees.",
+  "marks": "brown streaked head, orange bill and eye skin, green body, loud kutroo call, fruiting trees, large barbet",
+  "region": "IN"
+ },
+ {
+  "name": "Black-rumped flameback",
+  "sci": "Dinopium benghalense",
+  "size": 3,
+  "colors": "beak:black head:red/black/white throat:black/white breast:white/black belly:white/black back:gold wings:gold/black tail:black legs:grey crest:red",
+  "features": "crest:1 beak:long",
+  "note": "A golden-backed woodpecker with a black rump and a red crest on the male. Clings to tree trunks and drums on dead wood.",
+  "marks": "woodpecker, red crest male, golden yellow back, black rump, streaked black and white underparts, drumming, tree trunks, gardens",
+  "region": "IN"
+ },
+ {
+  "name": "Yellow-footed green pigeon",
+  "sci": "Treron phoenicopterus",
+  "size": 3,
+  "colors": "beak:grey head:green/yellow throat:yellow breast:yellow belly:green/white back:green wings:green/black/purple tail:grey legs:yellow",
+  "features": "",
+  "note": "A soft yellow-green pigeon with yellow legs and a lilac patch at the shoulder. Hard to spot as it feeds quietly in fruiting fig trees.",
+  "marks": "green pigeon, yellow legs, lilac shoulder patch, fig trees, whistling call, camouflaged in leaves, flocks",
+  "region": "IN"
+ },
+ {
+  "name": "Blue rock thrush",
+  "sci": "Monticola solitarius",
+  "size": 2,
+  "colors": "beak:black head:blue throat:blue breast:blue belly:blue back:blue wings:blue/black tail:blue/black legs:black",
+  "features": "",
+  "note": "The male is a uniform slaty blue thrush that perches upright on rocks and buildings. A winter visitor to much of India.",
+  "marks": "thrush, uniform slaty blue male, perches on rocks and buildings, upright posture, winter visitor, fluty song",
+  "region": "IN"
+ },
+ {
+  "name": "White wagtail",
+  "sci": "Motacilla alba",
+  "size": 2,
+  "colors": "beak:black head:white/black throat:black/white breast:black belly:white back:grey wings:grey/black/white tail:black/white legs:black",
+  "features": "tail:long",
+  "note": "A neat black, white and grey bird that pumps its long tail up and down as it runs along the ground near water.",
+  "marks": "wagtail, pumps tail up and down, black bib, white face, grey back, long tail, runs on ground near water, winter visitor",
+  "region": "IN"
+ },
+ {
+  "name": "White-browed wagtail",
+  "sci": "Motacilla maderaspatensis",
+  "size": 2,
+  "colors": "beak:black head:black/white throat:black breast:black belly:white back:black wings:black/white tail:black/white legs:grey/brown",
+  "features": "tail:long",
+  "note": "The largest wagtail, black above with a bold white eyebrow, a white wing stripe and a white belly. Bobs its long tail beside streams and ghats.",
+  "marks": "largest wagtail, white eyebrow stripe, black above, white wing patch, pumps long tail, rivers and ghats",
+  "region": "IN"
+ },
+ {
+  "name": "Oriental darter",
+  "sci": "Anhinga melanogaster",
+  "size": 4,
+  "colors": "beak:yellow/grey head:brown throat:white/buff breast:black/brown belly:black back:black/brown wings:grey/black tail:black legs:black",
+  "features": "beak:long tail:long",
+  "note": "The snakebird: a long thin S-shaped neck, a dagger bill, and a body that swims so low that only the neck shows. Dries its wings in the sun.",
+  "marks": "snakebird, long thin S-shaped neck, swims with only neck above water, dries wings, dagger bill, silvery wing streaks, lakes",
+  "region": "IN"
+ },
+ {
+  "name": "Black-headed ibis",
+  "sci": "Threskiornis melanocephalus",
+  "size": 4,
+  "colors": "beak:black head:black throat:black breast:white belly:white back:white wings:white/grey tail:white legs:black",
+  "features": "beak:long",
+  "note": "A white wader with a bare black head and neck and a long, down-curved black bill. Feeds in wetlands and wet fields.",
+  "marks": "ibis down-curved long black bill, bare black head and neck, white body, wetlands, fields, flocks, wading",
+  "region": "IN"
+ },
+ {
+  "name": "Spot-billed pelican",
+  "sci": "Pelecanus philippensis",
+  "size": 4,
+  "colors": "beak:pink/grey head:white/grey throat:pink/white breast:white belly:white back:grey/white wings:white/grey/black tail:grey legs:pink",
+  "features": "beak:huge",
+  "note": "A big grey-white pelican with a huge pouched bill dotted with spots. Floats on lakes and fishes in groups.",
+  "marks": "pelican huge pouched bill, spots on bill, floats on lakes, grey-white, fishing in groups, huge wings, wetlands",
+  "region": "IN"
+ },
+ {
+  "name": "Greater flamingo",
+  "sci": "Phoenicopterus roseus",
+  "size": 4,
+  "colors": "beak:pink/black head:white/pink throat:white breast:white/pink belly:white/pink back:white/pink wings:pink/black tail:pink/white legs:pink",
+  "features": "legs:long beak:hooked",
+  "note": "A tall, pale pink-white wader with very long legs and neck and a sharply bent bill. Black flight feathers show in flight.",
+  "marks": "flamingo very long legs and neck, bent bill, pink and white, flocks in shallow lakes and lagoons, black flight feathers",
+  "region": "IN"
+ },
+ {
+  "name": "Bar-headed goose",
+  "sci": "Anser indicus",
+  "size": 4,
+  "colors": "beak:orange/yellow head:white/black throat:white breast:grey belly:grey/white back:grey wings:grey/black tail:grey/white legs:orange",
+  "features": "",
+  "note": "A pale grey goose with two black bars on a white head and an orange bill. Famous for crossing the Himalaya; a winter visitor to wetlands.",
+  "marks": "goose, two black bars on white head, crosses the Himalaya, winter visitor, grey body, honking flocks, wetlands",
+  "region": "IN"
+ },
+ {
+  "name": "Ruddy shelduck",
+  "sci": "Tadorna ferruginea",
+  "size": 4,
+  "colors": "beak:black head:buff/cream throat:orange breast:orange belly:orange back:orange wings:white/black/green tail:black legs:black",
+  "features": "",
+  "note": "A goose-like duck, bright orange-brown all over with a pale buff head and black tail. White wing patches flash in flight.",
+  "marks": "brahminy duck, orange brown, pale buff head, white wing patches in flight, pairs on rivers, winter visitor, honking call",
+  "region": "IN"
+ },
+ {
+  "name": "Indian spot-billed duck",
+  "sci": "Anas poecilorhyncha",
+  "size": 3,
+  "colors": "beak:black/yellow head:brown/grey throat:white breast:brown belly:brown back:brown wings:brown/green/white tail:brown legs:orange/red",
+  "features": "",
+  "note": "A big brown, scaly-patterned duck with a pale throat and a black bill tipped in yellow. A green wing patch edged with white shows in flight.",
+  "marks": "spot-billed duck, yellow tip on black bill, pale throat, green wing patch bordered white, ponds and wetlands, quacks",
+  "region": "IN"
+ },
+ {
+  "name": "Lesser whistling duck",
+  "sci": "Dendrocygna javanica",
+  "size": 3,
+  "colors": "beak:grey head:brown throat:buff breast:chestnut belly:chestnut/buff back:brown wings:brown/chestnut tail:brown legs:grey",
+  "features": "",
+  "note": "A chestnut-brown, long-necked duck that whistles as it flies. Often perches on trees and gathers in big flocks on lakes.",
+  "marks": "whistling duck, whistles in flight, chestnut rump, perches on trees, flocks on lakes, long neck, brown duck",
+  "region": "IN"
+ },
+ {
+  "name": "Rock eagle-owl",
+  "sci": "Bubo bengalensis",
+  "size": 4,
+  "colors": "beak:black/grey head:brown/buff throat:white breast:buff/brown belly:buff back:brown wings:brown tail:brown legs:buff",
+  "features": "crest:1 beak:hooked",
+  "note": "A big owl with prominent ear tufts, orange eyes and a deep booming hoot. Roosts on rocky outcrops and old buildings.",
+  "marks": "eagle-owl large ear tufts, orange eyes, deep booming hoot, rocky outcrops, nocturnal, streaked buff, large owl",
+  "region": "IN"
+ },
+ {
+  "name": "Greater racket-tailed drongo",
+  "sci": "Dicrurus paradiseus",
+  "size": 3,
+  "colors": "beak:black head:black throat:black breast:black belly:black back:black wings:black tail:black legs:black crest:black",
+  "features": "crest:1 tail:long",
+  "note": "A glossy black forest drongo with a tufted forehead and two wire-like outer tail feathers ending in small rackets. A brilliant mimic.",
+  "marks": "drongo, wire-like outer tail feathers with rackets, tufted forehead crest, glossy black, mimics other birds, forest",
+  "region": "IN"
+ },
+ {
+  "name": "Demoiselle crane",
+  "sci": "Anthropoides virgo",
+  "size": 4,
+  "colors": "beak:grey/yellow head:black/white throat:black breast:black belly:grey back:grey wings:grey tail:grey legs:black",
+  "features": "legs:long beak:long",
+  "note": "A slim, elegant grey crane with a black neck and breast and a white plume behind each eye. Winters in big flocks in Rajasthan and Gujarat.",
+  "marks": "crane, small and elegant, black neck and breast, white tuft behind eye, grey body, winter flocks, long legs, trumpeting calls",
+  "region": "IN"
+ },
+ {
+  "name": "Himalayan monal",
+  "sci": "Lophophorus impejanus",
+  "size": 4,
+  "colors": "beak:grey head:green throat:green breast:blue belly:black back:purple/blue wings:blue/green tail:chestnut legs:grey crest:green",
+  "features": "crest:1",
+  "note": "A metallic rainbow of a pheasant. The male shimmers in green, blue, purple and copper, with a wiry crest and a white patch on the back.",
+  "marks": "monal pheasant, metallic rainbow colours, curved crest, white rump patch, high Himalaya, shimmering male, rhododendron slopes",
+  "region": "IN"
+ },
+ {
+  "name": "Blue-throated barbet",
+  "sci": "Psilopogon asiaticus",
+  "size": 2,
+  "colors": "beak:grey head:blue/red throat:blue breast:green belly:green back:green wings:green tail:green legs:grey",
+  "features": "beak:huge",
+  "note": "A plump green barbet with a sky-blue face and throat and red patches on the forehead and nape. Calls repeatedly from the treetops.",
+  "marks": "barbet blue throat and cheeks, red patch on forehead and nape, green body, plump, forest in foothills",
+  "region": "IN"
+ },
+ {
+  "name": "Himalayan bulbul",
+  "sci": "Pycnonotus leucogenys",
+  "size": 2,
+  "colors": "beak:black head:black/white throat:white breast:grey/brown belly:white back:brown wings:brown tail:brown/white legs:black crest:black",
+  "features": "crest:1",
+  "note": "A bulbul of northern hills and plains with a black crest, a white cheek patch and a lemon-yellow patch under the tail.",
+  "marks": "black head and pointed crest, white cheek patch, yellow under tail, northern India, chirpy calls, garden",
+  "region": "IN"
+ },
+ {
+  "name": "Purple-rumped sunbird",
+  "sci": "Leptocoma zeylonica",
+  "size": 1,
+  "colors": "beak:black head:purple/green throat:purple breast:maroon/yellow belly:yellow back:brown/maroon wings:brown tail:black legs:black",
+  "features": "beak:thin",
+  "note": "A tiny nectar-feeder. The male has a glittering purple-green crown and throat, a maroon back and a yellow belly.",
+  "marks": "sunbird, curved thin bill, nectar, flowers, hovers, glittering purple crown, tiny, yellow belly",
+  "region": "IN"
+ },
+ {
+  "name": "Little egret",
+  "sci": "Egretta garzetta",
+  "size": 3,
+  "colors": "beak:black head:white throat:white breast:white belly:white back:white wings:white tail:white legs:black/yellow",
+  "features": "beak:long legs:long",
+  "note": "A slim, all-white heron with a thin black bill, black legs and yellow feet. Often stirs the mud with its feet to flush fish.",
+  "marks": "white heron egret, black bill, black legs yellow feet, wading, shallow water, delicate plumes breeding",
+  "region": "IN"
+ },
+ {
+  "name": "Great egret",
+  "sci": "Ardea alba",
+  "size": 4,
+  "colors": "beak:yellow head:white throat:white breast:white belly:white back:white wings:white tail:white legs:black",
+  "features": "beak:long legs:long",
+  "note": "A tall, all-white heron with a long S-curved neck and a heavy yellow bill. Stands motionless in shallow water.",
+  "marks": "white heron egret, tall, long S-curved neck, yellow dagger bill, black legs, wetlands, stands still, large",
+  "region": "IN"
+ },
+ {
+  "name": "Grey heron",
+  "sci": "Ardea cinerea",
+  "size": 4,
+  "colors": "beak:yellow head:white/black throat:white breast:white/grey belly:grey back:grey wings:grey/black tail:grey legs:brown/yellow crest:black",
+  "features": "beak:long legs:long",
+  "note": "A large, grey-backed heron with a white head, a black eye-stripe ending in a thin plume, and a dagger bill.",
+  "marks": "grey heron large, white neck, black head plume, dagger bill, hunched at the water edge, wetlands, croaking call",
+  "region": "IN"
  }
 ]

@@ -19,6 +19,11 @@ Free community project. Results may not be 100% accurate.
    and set `ALLOWED_ORIGIN` in `worker/wrangler.toml` to your Pages URL.
 Check current free-tier limits before launch.
 
+## Data notes
+`birds.json` holds 100 species (85 recorded in India; `region` is `IN` or `other`). Colours, sizes and field marks were written from general
+ornithological knowledge in original wording, not copied from Wikipedia, Salim Ali or Cornell text. They have not yet been checked against a field guide
+or the Indian BIRDS checklist, so treat them as a first draft and correct anything that looks wrong.
+
 ## Adding birds
 Add an object to `birds.json`. `colors` is `part:color/color` pairs (parts: beak head throat breast belly back wings tail legs crest);
 `features` is optional, e.g. `beak:long tail:long legs:long crest:1`. Colour names must exist in the `C` table in `app.js`.
