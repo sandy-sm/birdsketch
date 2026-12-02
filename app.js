@@ -29,9 +29,11 @@ const SCORED=['beak','head','throat','breast','belly','back','wings','tail','leg
 const NEAR={red:'orange pink purple',orange:'red yellow brown',yellow:'orange green white',green:'yellow blue',blue:'green purple',purple:'blue pink red',pink:'red purple white',brown:'orange black grey',black:'grey brown',white:'grey pink yellow',grey:'white black brown'};
 const FN={beak:{long:'thin',thin:'long',huge:'long',hooked:'huge'}};
 
-const RAW=(await loadBirds()).map(b=>[b.name,b.sci,b.size,b.colors,b.features,b.note,b.marks]);
+const BIRDS=await loadBirds();
+const RAW=BIRDS.map(b=>[b.name,b.sci,b.size,b.colors,b.features,b.note,b.marks]);
 const kv=s=>Object.fromEntries(s.split(' ').filter(Boolean).map(x=>{const[k,v]=x.split(':');return[k,v]}));
 const SP=RAW.map(([n,sci,z,c,f,note,marks])=>{const cc=kv(c),ff=kv(f);for(const k in cc)cc[k]=cc[k].split('/');for(const k in ff)if(/^\d$/.test(ff[k]))ff[k]=+ff[k];return{n,sci,z,c:cc,f:ff,note,marks}});
+SP.forEach((s,i)=>{s.img=BIRDS[i].image||null});
 
 /* ---------- RAG: BM25 retrieval over each species' written description ---------- */
 const STOP=new Set("the a an is are was were it its it's has have had with and of on in to very bit bird looks look like i saw see seen some kind color colour colored coloured that this but or at as from be by so also quite really mostly mainly all over kinda sort little bit".split(' '));
@@ -178,13 +180,20 @@ function heard(){
   if(T.f.crest!=null)out.push(`<li><span class="dot">✎</span><span>${T.f.crest?'has a crest':'no crest'}</span></li>`);
   return out.join('');
 }
+const safeUrl=u=>/^https:\/\//.test(u||'')?esc(u):'';
+function photoHtml(s){
+  const im=s.img;if(!im||!safeUrl(im.url))return'';
+  const lic=safeUrl(im.licenseUrl)?`<a href="${safeUrl(im.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(im.license)}</a>`:esc(im.license);
+  const src=safeUrl(im.page)?` · <a href="${safeUrl(im.page)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>`:' · Wikimedia Commons';
+  return`<figure class="photo"><img src="${safeUrl(im.url)}" alt="Reference photo of a ${esc(s.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>Reference photo of the species, not your sighting.<br>Photo: ${esc(im.author)}${src} · ${lic}</figcaption></figure>`;
+}
 function renderMatch(){
   const M=$('#mres');
   if(!has()){M.innerHTML=`<h2>Best guess</h2><p class="empty">Describe a bird and I'll compare it against ${SP.length} species in my field guide, from hummingbirds to cranes.</p><h2>Try saying</h2><p class="empty">Colours with body parts, a size from tiny to large, or field marks like a forked tail, eye stripe, casque or heart-shaped face.</p>`;return}
   const r=rank(),a=r[0],pc=v=>Math.round(v*100),i=x=>SP.indexOf(x.s);
   const brk=x=>[x.hasReg?`regex ${pc(x.reg)}`:'',x.hasRag?`RAG ${pc(x.rag)}`:''].filter(Boolean).join(' · ');
   const key=JSON.stringify(T),cl=CL&&CL.key===key?CL:null;
-  M.innerHTML=`<h2>Best guess</h2><div class="top"><div class="pct">${pc(a.p)}<small>%</small></div><h3>${a.s.n}</h3><p class="sci">${a.s.sci}</p><span class="meter"><i style="width:${pc(a.p)}%"></i></span><p class="brk">${brk(a)}</p>${a.hits.length?`<p class="hits">Matched in its description: ${a.hits.slice(0,6).map(esc).join(', ')}</p>`:''}<p>${a.s.note}</p><button class="btn" data-sp="${i(a)}">Paint it as this bird</button>
+  M.innerHTML=`<h2>Best guess</h2><div class="top">${photoHtml(a.s)}<div class="pct">${pc(a.p)}<small>%</small></div><h3>${a.s.n}</h3><p class="sci">${a.s.sci}</p><span class="meter"><i style="width:${pc(a.p)}%"></i></span><p class="brk">${brk(a)}</p>${a.hits.length?`<p class="hits">Matched in its description: ${a.hits.slice(0,6).map(esc).join(', ')}</p>`:''}<p>${a.s.note}</p><button class="btn" data-sp="${i(a)}">Paint it as this bird</button>
   ${SAMPLE?`<button class="btn ghost" data-claude ${busy?'disabled':''}>${busy?'Claude is checking…':'Double-check with Claude'}</button>`:''}
   ${cl?`<p class="cl"><b>Claude:</b> ${cl.name?esc(cl.name):'none of these'+(cl.sug?`, maybe a ${esc(cl.sug)}`:'')} · ${cl.conf}%</p>`:''}</div>
   <h2>Also possible · tap to paint</h2><ul class="alt">${r.slice(1,5).map(x=>`<li><button data-sp="${i(x)}"><span>${x.s.n}</span><b>${pc(x.p)}%</b><span class="meter"><i style="width:${pc(x.p)}%"></i></span><small>${brk(x)}</small></button></li>`).join('')}</ul>
